@@ -21,7 +21,7 @@ React je open-source frontendová knižnica JavaScriptu na vytváranie používa
 
 [React (webový framework) – Wikipédia (wikipedia.org)](https://sk.wikipedia.org/wiki/React_(webov%C3%BD_framework))
 
-**Spring Boot**
+**Spring Boot**  
 Spring Boot je najpoužívanejší backendový framework pre Javu a Kotlin.
 
 * [Co je Java Spring Boot?– Úvod do platformy Spring Boot | Microsoft Azure](https://azure.microsoft.com/cs-cz/resources/cloud-computing-dictionary/what-is-java-spring-boot/)
