@@ -16,7 +16,7 @@
 * WMS, WMTS, 3D tiles (referencne data)
 
 ***
-**React**
+**React**  
 React je open-source frontendová knižnica JavaScriptu na vytváranie používateľských rozhraní alebo komponentov používateľského rozhrania.
 
 [React (webový framework) – Wikipédia (wikipedia.org)](https://sk.wikipedia.org/wiki/React_(webov%C3%BD_framework))
